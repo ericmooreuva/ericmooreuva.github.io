@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eric Moore | My Vision</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            background: #f5f2ee !important;
+            background-image: url("images/vision_bg.png") !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-attachment: fixed !important;
+            background-repeat: no-repeat !important;
+            font-family: 'Outfit', sans-serif;
+            color:rgb(35, 45, 75);
+            min-height: 100vh;
+        }
+        header {
+            background: rgba(245,242,238,0.92) !important;
+            border-bottom: 1px solid rgba(248,76,30,0.2);
+            height: auto !important;
+            padding: 14px 32px !important;
+        }
+        header a { color: rgba(35,48,75,) !important; font-family:'Outfit',sans-serif; font-size:13px; letter-spacing:0.1em; }
+        header a:hover { color: #f84c1e !important; }
+        header h1 { display: none; }
+        footer { position: relative; z-index: 10; }
+
+        .vision-page {
+            min-height: calc(100vh - 100px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 32px;
+        }
+
+        .vision-card {
+            max-width: 720px;
+            width: 100%;
+            background: rgba(245,242,238,0.88);
+            border-radius: 2px;
+            padding: 64px 72px;
+            border-left: 4px solid #f84c1e;
+            position: relative;
+            animation: fadeUp 1s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeUp {
+            from { opacity:0; transform:translateY(24px); }
+            to   { opacity:1; transform:translateY(0); }
+        }
+
+        /* corner brackets */
+        .vision-card::before {
+            content:'';
+            position:absolute; top:-1px; right:-1px;
+            width:40px; height:40px;
+            border-top:2px solid #f84c1e;
+            border-right:2px solid #f84c1e;
+        }
+        .vision-card::after {
+            content:'';
+            position:absolute; bottom:-1px; right:-1px;
+            width:40px; height:40px;
+            border-bottom:2px solid #f84c1e;
+            border-right:2px solid #f84c1e;
+        }
+
+        .eyebrow {
+            font-family:'Outfit',sans-serif;
+            font-size:11px; font-weight:600;
+            letter-spacing:0.3em; text-transform:uppercase;
+            color:#f84c1e; margin-bottom:1.2rem;
+        }
+
+        .vision-headline {
+            font-family:'Cormorant Garamond',serif;
+            font-size:4rem; font-weight:300;
+            line-height:1.1; color:#23304b;
+            margin-bottom:0.3rem;
+        }
+        .vision-headline em { font-style:italic; color:#f84c1e; }
+
+        .divider {
+            display:flex; align-items:center; gap:12px;
+            margin:1.8rem 0;
+        }
+        .divider-line { flex:1; height:1px; background:rgba(35,48,75,0.18); }
+        .divider-dot  { width:6px;height:6px;border-radius:50%;background:#f84c1e;flex-shrink:0; }
+
+        .vision-body {
+            font-family:'Outfit',sans-serif;
+            font-size:1.02rem; font-weight:300;
+            line-height:2; color:rgba(35,48,75,0.72);
+            margin-bottom:2rem;
+            position:static; text-align:left;
+            margin-left:0; margin-right:0;
+        }
+
+        .pull-quote {
+            border-left:3px solid #f84c1e;
+            padding:0.8rem 0 0.8rem 1.5rem;
+            margin-bottom:2rem;
+        }
+        .pull-quote p {
+            font-family:'Cormorant Garamond',serif;
+            font-size:1.45rem; font-weight:400; font-style:italic;
+            line-height:1.5; color:#23304b;
+            position:static; margin:0; text-align:left;
+        }
+
+        .stats-row { display:flex; gap:1rem; flex-wrap:wrap; }
+        .stat-pill {
+            background:#23304b; color:#f0ece4;
+            border-radius:4px; padding:10px 18px;
+            font-family:'Outfit',sans-serif;
+            font-size:0.8rem; font-weight:600;
+            letter-spacing:0.08em; text-transform:uppercase;
+        }
+        .stat-pill span {
+            display:block; font-size:1.3rem; font-weight:700;
+            color:#f84c1e; letter-spacing:0; text-transform:none;
+        }
+
+        @media(max-width:640px) {
+            .vision-card { padding:40px 28px; }
+            .vision-headline { font-size:2.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav><ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="myvision.html">My Vision</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul></nav>
+    </header>
+
+    <div class="vision-page">
+        <div class="vision-card">
+
+            <div class="eyebrow">My Vision</div>
+
+            <div class="vision-headline">
+                Turning Ideas into<br><em>Impact</em>
+            </div>
+
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-dot"></div>
+                <div class="divider-line"></div>
+            </div>
+
+            <p class="vision-body">
+                My vision is geared towards turning ideas into impact. I want to use curiosity, creativity, and data and build things that make a true difference.
+                I don't want to just think about what can be done - I want to be the one who acts on it, who builds it, who makes it happen.
+                I'm constantly pushing myself to learn more, to do more, and to be more, with the sole purpose of making an impact in whatever I do.
+            </p>
+
+            <div class="pull-quote">
+                <p>“The goal is to turn data into information, and information into insight.” — Carly Fiorina</p>
+            </div>
+
+            <p class="vision-body">
+                Growing up as a team athlete taught me 
+            </p>
+
+            <div class="stats-row">
+                <div class="stat-pill"><span>D1</span>Athlete</div>
+                <div class="stat-pill"><span>4×</span>State Champion</div>
+                <div class="stat-pill"><span>UVA</span>Data Science</div>
+                <div class="stat-pill"><span>'29</span>Class</div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        University of Virginia | Eric Moore | Class of '29 | zqu3wh@virginia.edu
+    </footer>
+</body>
+</html>

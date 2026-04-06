@@ -1,0 +1,588 @@
+/* ── Global Typography System (from your vision section) ── */
+
+/* Base text */
+body {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    letter-spacing: 0.02em;
+}
+
+/* Headings (elegant serif look) */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    line-height: 1.1;
+    letter-spacing: 0.01em;
+}
+
+/* Paragraphs */
+p {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+/* Small uppercase label text (like nav / tags) */
+.small-text,
+nav a,
+header a,
+.project-text .tag {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+/* Accent/emphasis text (like italic highlight) */
+em {
+    font-style: italic;
+}
+
+/* Quotes */
+blockquote,
+.pull-quote p {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* Body Styles */
+body {
+    background-color: rgb(35, 45, 75); /* fallback color */
+    background-image: url("images/cleanbackground.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: rgb(35, 45, 75);
+    font-family: 'Outfit', sans-serif;
+
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    padding: 20px;
+    height: 300px;
+    text-align: center;
+    background: transparent;
+}
+
+header a {
+    color: rgb(35, 45, 75);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 40px;
+    font-family: 'Outfit', sans-serif;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+}
+
+/* Logo link */
+header .logo a {
+    background-image: url("images/uva_athletics_all.png");
+    background-repeat: no-repeat;
+    background-size: 300px;
+
+    width: 300px;
+    height: 80px;
+
+    position: relative;
+    top: -30px;
+
+    text-indent: -9999px; /* hides text */
+}
+
+
+/* Text */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+
+    margin: 0 100px;
+    position: relative;
+    top: 20px;
+}
+
+/* Mobile paragraph variant */
+p.mobile {
+    font-size: 18px;
+    margin: 0 20px;
+}
+
+/* Legacy paragraph class used on project page — keep compatible
+   Use a container with class .projpage (wrap image + paragraph)
+   Example HTML:
+   <div class="projpage">
+     <img src="...">
+     <p class="projpage">Description</p>
+   </div>
+*/
+
+.projpage {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.projpage img {
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    flex: 0 0 auto;
+}
+
+/* keep the existing `p.projpage` selector for users who applied the class
+   directly to the paragraph element — make it participate in flex layout */
+p.projpage {
+    flex: 1 1 auto;
+    margin: 0;
+    text-align: left; /* override global centered paragraphs */
+    position: static;
+    left: auto;
+    top: auto;
+}
+
+@media screen and (max-width: 700px) {
+    .projpage {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .projpage p,
+    p.projpage {
+        text-align: center;
+    }
+
+    .projpage img {
+        max-width: 60%;
+    }
+}
+
+/* Sections */
+section {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    background: transparent;
+    color: rgb(35, 45, 75);
+}
+
+/* Features */
+.features {
+    padding: 1px;
+    display: flex;
+    flex-wrap: wrap;
+    background: transparent;
+}
+
+.features figure {
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    position: relative;
+    top: -50px;
+}
+
+/* Make entire figure clickable */
+.features figure a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Image styling */
+.features img {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+/* Hover & focus effect */
+.features figure a:hover img,
+.features figure a:focus img {
+    transform: scale(1.06);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+.features figure a:focus {
+    outline: 3px solid rgba(248, 76, 30, 0.6);
+    outline-offset: 3px;
+}
+
+/* Navigation */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+}
+
+li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+li:hover,
+a:hover {
+    color: rgb(248, 76, 30);
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+
+    background: rgb(35, 45, 75);
+    color: rgb(248, 76, 30);
+    font-size: 12px;
+}
+
+/* Adjusting Text */
+@media screen and (max-width: 650px) {
+    p.mobile {
+        font-size: 12px;
+        margin: 0 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    p.mobile {
+        font-size: 12px;
+        margin: 0 10px;
+    }
+}
+
+/* Scrolling */
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.block {
+    animation: appear 5s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+/* Carousel/slider */
+.carousel {
+    width: 60%;
+    height: 70vh;
+    margin: -10rem auto 2rem;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Carousel viewport */
+.carousel .viewport {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Slide list */
+.carousel .list {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 600ms ease-in-out;
+}
+
+.carousel .item {
+    flex: 0 0 100%;
+    position: relative;
+}
+
+.carousel .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    box-shadow:
+        inset 0 0 30px rgba(248, 76, 30, 0.6),
+        0 10px 35px rgba(248, 76, 30, 0.4);
+
+    transition: filter 300ms ease;
+}
+
+.carousel .item:hover img {
+    filter: blur(5px);
+}
+
+/* Slide content overlay */
+.carousel .content {
+    position: absolute;
+    inset: 0;
+
+    padding: 30px 40px;
+    text-align: center;
+
+    background-color: rgba(35, 45, 75, 0.6);
+    border: 2px solid rgba(248, 76, 30, 0.5);
+    border-radius: 8px;
+
+    color: white;
+    text-shadow: 0 10px 15px rgba(248, 76, 30, 0.7);
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 300ms ease;
+}
+
+.carousel .item:hover .content {
+    opacity: 1;
+    pointer-events: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    border-radius: 0;
+}
+
+/* -Carousel Buttons */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: rgba(35, 45, 75, 0.6);
+    color: rgb(248, 76, 30);
+
+    border: none;
+    font-size: 2em;
+    padding: 15px 20px;
+    cursor: pointer;
+
+    border-radius: 4px;
+}
+
+.carousel-btn:hover {
+    background: rgba(35, 45, 75, 0.9);
+    color: white;
+}
+
+.carousel-btn.prev {
+    left: -80px;
+}
+
+.carousel-btn.next {
+    right: -80px;
+}
+
+/* Carousel Indicators */
+.carousel-indicators {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 8px;
+}
+
+.carousel-indicators .indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+
+    cursor: pointer;
+}
+
+.carousel-indicators .indicator.active {
+    background: rgb(248, 76, 30);
+    box-shadow: 0 0 8px rgba(248, 76, 30, 0.45);
+}
+/* ── Project page layout ── */
+        .projects-container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 2rem auto 4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 4rem;
+        }
+
+        .project-card {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.7s ease forwards;
+        }
+
+        /* Every even card flips image to right */
+        .project-card.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .project-card:nth-child(1) { animation-delay: 0.1s; }
+        .project-card:nth-child(2) { animation-delay: 0.25s; }
+        .project-card:nth-child(3) { animation-delay: 0.4s; }
+        .project-card:nth-child(4) { animation-delay: 0.55s; }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Image side */
+        .project-img {
+            flex: 0 0 45%;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+            border: 2px solid rgba(248, 76, 30, 0.4);
+            transition: transform 300ms ease, box-shadow 300ms ease;
+        }
+
+        .project-img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 12px 40px rgba(248, 76, 30, 0.3);
+        }
+
+        .project-img img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Text side */
+        .project-text {
+            flex: 1;
+        }
+
+        .project-text h2 {
+            font-size: 1.5rem;
+            color: rgb(35, 45, 75);
+            margin: 0 0 0.5rem;
+            font-family: 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .project-text .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .project-text .tag {
+            background: rgba(35, 45, 75, 0.1);
+            color: rgb(35, 45, 75);
+            border: 1px solid rgba(35, 45, 75, 0.25);
+            border-radius: 20px;
+            padding: 2px 12px;
+            font-size: 0.78rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .project-text p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: rgb(35, 45, 75);
+            margin: 0 0 1rem;
+            text-align: left;
+            position: static;
+        }
+
+        .project-text ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 1.2rem;
+            text-align: left;
+        }
+
+        .project-text ul li {
+            display: block;
+            font-size: 0.9rem;
+            color: rgb(35, 45, 75);
+            padding: 3px 0 3px 1.2rem;
+            position: relative;
+            margin-right: 0;
+        }
+
+        .project-text ul li::before {
+            content: '▸';
+            color: rgb(248, 76, 30);
+            position: absolute;
+            left: 0;
+        }
+
+        .project-link {
+            display: inline-block;
+            padding: 8px 20px;
+            background: rgb(35, 45, 75);
+            color: rgb(248, 76, 30) !important;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: background 200ms ease, color 200ms ease;
+        }
+
+        .project-link:hover {
+            background: rgb(248, 76, 30);
+            color: white !important;
+        }
+
+        /* Divider between cards */
+        .project-divider {
+            width: 60%;
+            margin: 0 auto;
+            border: none;
+            border-top: 1px solid rgba(35, 45, 75, 0.15);
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 700px) {
+            .projects-container { width: 92%; gap: 2.5rem; }
+            .project-card,
+            .project-card.reverse { flex-direction: column; }
+            .project-img { flex: none; width: 100%; }
+            .project-img img { height: 200px; }
+        }
+
+        

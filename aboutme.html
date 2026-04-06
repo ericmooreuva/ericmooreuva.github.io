@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Page!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+    body {
+        background-image: url("images/aboutme_bg.png") !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-attachment: fixed !important;
+        background-repeat: no-repeat !important;
+        background-color: #f5f2ee !important;
+    }
+</style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="myvision.html">My Vision</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>About Me</h1>
+            
+    </header>
+
+    <div class="carousel">
+        <button class="carousel-btn prev" onclick="prevItem()">❮</button>
+        <div class="viewport">
+        <div class="list">
+            <div class="item slide-1">
+                <img src="images/hsv.png">
+                <div class="content">
+                    <div class="title">Hometown</div>
+                    <!-- <div class="topic">Hometown</div> -->
+                    <div class="description">
+                        I am from Huntsville, Alabama, I have lived there my whole life until coming to UVA. 
+                        I went to Huntsville High School and graduated in 2025. GBR!
+                        
+                    </div>  
+                </div>
+            </div>
+            <div class="item slide-2">
+                <img src="images/hhs_circle.png">
+                <div class="content">
+                    <div class="title">Athletics</div>
+                    <!-- <div class="topic">University of Virginia</div> -->
+                    <div class="description">
+                        For the past 7 years, I have been doing Cross Country and Track & Field.
+                        I ran at Huntsville High School, where we were able to win multiple state championships as a team.
+                        Being a part of this group of guys has taught me the importance of team work, communication, and perserverance.
+                        My senior year, I was the team captain, which gave me the oppurtunity not only to lead them to a state championship, but to also teach them the importance of family.
+                        As a result of all this hard work...
+                    
+
+                    </div>  
+                </div>
+            </div>
+            <div class="item slide-3">
+                <img src="images/hhs_circle.png">
+                <div class="content">
+                    <div class="title">Athletics</div>
+                    <!-- <div class="topic">University of Virginia</div> -->
+                    <div class="description">
+                        Each and every one of these guys has become like a brother to me. 
+                        Consequently, I wasn't racing as much for myself, but for them.
+                        I wanted to win for the team, and do it alongside them.
+                        This team taught me that true strength doesn't come from yourself, but from the people, the team around you.
+                        Individually, I was able to...
+
+
+                    </div>  
+                </div>
+            </div>
+            <div class="item slide-4">
+                <img src="images/uva_media.jpg">
+                <div class="content">
+                    <div class="title">Athletics</div>
+                    <!-- <div class="topic">University of Virginia</div> -->
+                    <div class="description">
+                        Win multiple individual state championships, and be named the Gatorade Player of the Year for the state of Alabama in Cross Country.
+                        In my opinion, however, these moments weren't as important to me as the ones I did with the guys.
+                        Teamwork and family are what I most value, and I cannot be anymore grateful than to run at the University of Virginia.
+
+                    </div>  
+                </div>
+            </div>
+            <div class="item slide-5">
+                <img src="images/hhs_circle.png">
+                <div class="content">
+                    <div class="title">Athletics</div>
+                    <!-- <div class="topic">University of Virginia</div> -->
+                    <div class="description">
+                        For the past 7 years, I have been doing Cross Country and Track & Field.
+                        I ran at Huntsville High School, where we were able to win multiple state championships as a team.
+                        Being a part of this team has taught me the importance of team work, communication, and perserverance.
+
+                    </div>  
+                </div>
+            </div>
+            <div class="item slide-6">
+                <img src="images/vision.png">
+                <div class="content">
+                    <div class="title">Hobbies</div>
+                    <!-- <div class="topic">Future Goals</div> -->
+                    <div class="description">
+                        Looking to make an impact in technology and contribute to innovative solutions.
+                    </div>  
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="carousel-indicators">
+            <button class="indicator" data-index="0" aria-label="Slide 1"></button>
+            <button class="indicator" data-index="1" aria-label="Slide 2"></button>
+            <button class="indicator" data-index="2" aria-label="Slide 3"></button>
+            <button class="indicator" data-index="3" aria-label="Slide 4"></button>
+            <button class="indicator" data-index="4" aria-label="Slide 5"></button>
+            <button class="indicator" data-index="5" aria-label="Slide 6"></button>
+        </div>
+        <button class="carousel-btn next" onclick="nextItem()">❯</button>
+    </div>
+
+    <footer>
+        Univeristy of Virginia | Eric Moore | 2029' | zqu3wh@virginia.edu
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+
+</html>

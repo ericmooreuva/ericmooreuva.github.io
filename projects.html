@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Eric Moore | Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+    body {
+        background-image: url("images/projects_bg.png") !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-attachment: fixed !important;
+        background-repeat: no-repeat !important;
+        background-color: #0a0e1a !important;
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="myvision.html">My Vision</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Projects</h1>
+        <p>
+            Here are some of the projects I've worked on. Click on the links to view the code and learn more about each project!
+        </p>
+    </header>
+    
+    <div class="projects-container">
+
+        <div class="project-card">
+            <div class="project-img">
+                <img src="images/march_madness_preview.png" alt="March Madness Data Analysis">
+            </div>
+            <div class="project-text">
+                <h2>March Madness Data Analysis</h2>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">BeautifulSoup</span>
+                    <span class="tag">NumPy</span>
+                    <span class="tag">Matplotlib</span>
+                </div>
+                <ul>
+                    <li>Scraped NCAA tournament data (2015–2025) using Python, BeautifulSoup, and requests</li>
+                    <li>Built automated functions to collect and structure game data across multiple regions</li>
+                    <li>Cleaned and standardized team names using custom normalization and mapping techniques</li>
+                    <li>Handled API rate limiting and optimized data collection with timed requests</li>
+                    <li>Constructed a structured dataset for analyzing tournament trends and outcomes</li>
+                </ul>
+                <a href="https://github.com/ericmooreuva/mm-data-analysis" target="_blank" class="project-link">View on GitHub</a>
+            </div>
+        </div>
+
+        <hr class="project-divider">
+
+        <div class="project-card reverse">
+            <div class="project-img">
+                <img src="images/clearpath_project.png" alt="ClearPath PT">
+            </div>
+            <div class="project-text">
+                <h2>ClearPath PT</h2>
+                <div class="tags">
+                    <span class="tag">FastAPI</span>
+                    <span class="tag">React</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Stripe</span>
+                    <span class="tag">AWS</span>
+                </div>
+                <ul>
+                    <li>Built a full-stack SaaS platform for physical therapy clinics with a FastAPI backend, React frontend, and PostgreSQL database</li>
+                    <li>Implemented Stripe subscription billing with a 30-day free trial system, webhook handlers, and per-clinic feature gating</li>
+                    <li>Developed a HIPAA-aware patient portal with appointment reminders, discharge surveys, and secure JWT authentication</li>
+                    <li>Built a SuperAdmin panel with paginated audit logs tracking all PHI access events, filterable by clinic, user, and endpoint</li>
+                    <li>Deployed on AWS with a dual email provider setup (SES + SendGrid), Route 53 DNS, and automated reminder background loops</li>
+                </ul>
+                <a href="https://github.com/ericmooreuva/clearpath-pt" target="_blank" class="project-link">View on GitHub</a>
+            </div>
+        </div>
+
+        <hr class="project-divider">
+
+        <div class="project-card">
+            <div class="project-img">
+                <img src="images/navy.png" alt="Project 3">
+            </div>
+            <div class="project-text">
+                <h2>Project Title</h2>
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <ul>
+                    <li>Description bullet one</li>
+                    <li>Description bullet two</li>
+                    <li>Description bullet three</li>
+                </ul>
+                <a href="#" class="project-link">View on GitHub</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        University of Virginia | Eric Moore | Class of '29 | zqu3wh@virginia.edu
+    </footer>
+</body>
+
+</html>
